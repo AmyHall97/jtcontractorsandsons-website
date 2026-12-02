@@ -414,3 +414,33 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+/* Mobile only: headline → form → sub-heading → badges (JT Contractors) */
+@media (max-width: 767px) {
+  .hero__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .hero__copy {
+    display: contents;
+  }
+  .hero__eyebrow,
+  .hero__copy h1 {
+    order: 0;
+  }
+  #form {
+    order: 1;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 4px 0 24px;
+    background: #fff;
+  }
+  .hero__sub,
+  .hero__ticks,
+  .hero__copy .badges {
+    order: 2;
+  }
+  .hero__eyebrow {
+    align-self: flex-start;
+  }
+}
